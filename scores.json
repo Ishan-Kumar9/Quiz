@@ -1,0 +1,30 @@
+[
+    {
+        "roll": "003",
+        "category": "DSA",
+        "score": 4,
+        "total": 5,
+        "datetime": "2025-11-02 21:03:52"
+    },
+    {
+        "roll": "003",
+        "category": "DBMS",
+        "score": 2,
+        "total": 5,
+        "datetime": "2025-11-02 21:08:06"
+    },
+    {
+        "roll": "003",
+        "category": "PYTHON",
+        "score": 5,
+        "total": 5,
+        "datetime": "2025-11-02 22:58:52"
+    },
+    {
+        "roll": "1111",
+        "category": "DSA",
+        "score": 4,
+        "out_of": 5,
+        "datetime": "2025-11-18 19:12:15"
+    }
+]

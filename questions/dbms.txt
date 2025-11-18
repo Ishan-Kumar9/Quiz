@@ -1,0 +1,69 @@
+Which of the following is not a type of database model?
+A) Hierarchical
+B) Network
+C) Relational
+D) Sequential
+D
+
+What does SQL stand for?
+A) Simple Query Language
+B) Structured Query Language
+C) Sequential Query Language
+D) Strong Query Language
+B
+
+Which of the following is a DDL command?
+A) SELECT
+B) INSERT
+C) CREATE
+D) UPDATE
+C
+
+Which command is used to remove all records from a table but keep the structure?
+A) DROP
+B) DELETE
+C) TRUNCATE
+D) CLEAR
+C
+
+Which normal form removes transitive dependency?
+A) 1NF
+B) 2NF
+C) 3NF
+D) BCNF
+C
+
+What is a primary key?
+A) A key that uniquely identifies a record
+B) A key that can be null
+C) A key used for sorting
+D) A foreign key
+A
+
+What does the term ‘atomicity’ in transactions mean?
+A) All operations are completed or none
+B) Multiple users can access simultaneously
+C) Transactions are isolated
+D) Data is replicated
+A
+
+Which of the following is a valid aggregate function in SQL?
+A) SUM
+B) WHERE
+C) ORDER BY
+D) GROUP BY
+A
+
+What is the purpose of the foreign key?
+A) Uniquely identifies a record
+B) Enforces referential integrity
+C) Provides redundancy
+D) Creates duplicates
+B
+
+Which command is used to modify an existing record?
+A) UPDATE
+B) SELECT
+C) ALTER
+D) INSERT
+A

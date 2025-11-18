@@ -1,0 +1,69 @@
+Which of the following is the correct extension of a Python file?
+A) .pyth
+B) .pt
+C) .py
+D) .p
+C
+
+Which keyword is used to define a function in Python?
+A) def
+B) func
+C) function
+D) define
+A
+
+What is the output of print(2**3)?
+A) 6
+B) 8
+C) 9
+D) 12
+B
+
+Which data type is immutable in Python?
+A) List
+B) Set
+C) Dictionary
+D) Tuple
+D
+
+Which function is used to get input from the user?
+A) input()
+B) scan()
+C) get()
+D) read()
+A
+
+What is the output of len("Hello")?
+A) 4
+B) 5
+C) 6
+D) Error
+B
+
+Which module in Python is used for regular expressions?
+A) regex
+B) pyregex
+C) re
+D) rexp
+C
+
+What will be the output of print(type([]))?
+A) <class 'list'>
+B) <class 'tuple'>
+C) <class 'set'>
+D) <class 'dict'>
+A
+
+What is the correct syntax to import a module?
+A) include module
+B) using module
+C) import module
+D) require module
+C
+
+Which keyword is used for exception handling?
+A) handle
+B) except
+C) error
+D) raise
+B
